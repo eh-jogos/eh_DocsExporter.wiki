@@ -1,6 +1,6 @@
 [Home](Home)  
   
-[Documentation Site](https://eh-jogos.github.io/eh_DocsExporter//)  
+[Documentation Site](https://eh-jogos.github.io/eh_DocsExporter/)  
   
 **Quick Reference**  
  [HugoMarkdownDocsExporter](HugoMarkdownDocsExporter)  
