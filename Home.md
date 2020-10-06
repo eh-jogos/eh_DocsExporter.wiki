@@ -94,15 +94,32 @@ I usually include at least a "Home" page in the GitHub wiki besides the code ref
 
 _Image of Docs Exporter with Github Section filled up._
 
+Whenever you update your code or your comments, generate the json again and export the documentation again. That's it!
+
 If you need help with setting up GitHub wiki or cloning it locally take a look at the [official documentation](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages#cloning-wikis-to-your-computer)
 
 ### Exporting to Hugo
 
-After generating the Json, if you want to export to Hugo, just choose to which folder you want to export the markdown files, and press "Export hugo". For hugo it's best if you don't simply export directly into the "content" folder, but rather in a subfolder in there, like "content/reference" or something of the like. Also if you're using categories in your documentation, you can click "Generate Categories DB" button before exporting, and all the categories you're currently using will appear for you to customize their weights and descriptions.
-Image of Hugo section filled
+After generating the Json, if you want to export to Hugo, just choose to which folder you want to export the markdown files, and press "Export Hugo Docs Pages" button. For hugo it's best if you don't simply export directly into the "content" folder, but rather in a sub-folder in there, like "content/reference" or something of the like. 
+
+Also if you're using categories in your documentation, you can click "Build Categories Db" button before exporting, and all the categories you're currently using will appear for you to customize their weights and descriptions.
+
+_Image of Hugo section filled_
+
 Whenever you update your code or your comments, generate the json again and export the documentation again. That's it!
-## Final words
-I hope this plugin is usefull and helps you out in any way. If you enconuter any bugs, or need help with something in the plugin, please open an issue on github!
-If you liked the project and want to contribute to it, feel free to send me a message or send in a pull request! Also this project is under MIT License, so use it however you want, in any commercial projects, and if possible, link back to this page or to it's github page.
-If you liked the project and want to support it, consider tweeting about it or recomending it to friends who might find this plugin useful! Also, just a message saying thanks or showing off the cool docs you exported with this plugin does a great deal to make me know this is useful to someone else, which do makes me happy! 
-But if you want to support it with small donations, you can send me a tip on koffi, take a look at my patreon, or just buy my game on steam! 
+
+Some useful links if you need help setting up a Hugo site:
+- [Hugo Docs - Quick Start](https://gohugo.io/getting-started/quick-start/)
+- [Hugo Docs - Setting up Github pages](https://gohugo.io/hosting-and-deployment/hosting-on-github/)
+- [Hugo Learn Theme - a good theme for documentation](https://learn.netlify.app/en/)
+
+## Help and Support
+I hope this plugin is useful and helps you out in any way. If you encounter any bugs, or need help with something in the plugin, please open an [issue on GitHub](https://github.com/eh-jogos/eh_DocsExporter/issues)!
+
+If you liked the project and want to contribute to it, feel free to send me a message or send in a pull request! Also this project is under MIT License, so use it however you want, in any commercial projects, and if possible, link back to this page or to it's GitHub project page.
+
+If you liked the project and want to support it, consider tweeting about it or recommending it to friends who might find this plugin useful!
+
+Also, just a message saying thanks or showing off the cool docs you exported with this plugin does a great deal to make me know this is useful to someone else, which do makes me happy! 
+
+But if you want to support it with small donations, you can [buy my game on steam](https://store.steampowered.com/app/1315250/Escape_from_the_Cosmic_Abyss/), send me a tip on [ko-fi](https://ko-fi.com/eh_jogos) or take a look at my patreon!
