@@ -2,7 +2,7 @@
 
 There are some different ways of installing the plugin. The easiest one is downloading it from Godot's Asset Library directly from your project. 
 
-_Image of Godot with Asset Library Button highlighted_
+![Image of Godot with Asset Library Button highlighted](images/assetlib_button.png)  
 
 Click the Asset Library button inside the editor and in the search field begin typing eh_DocsExporter to find it.
 
