@@ -1,8 +1,8 @@
 [Home](Home)  
-[Installation][Installation]  
-[Documenting your code][Documenting]  
-[Exporting your documentation][Exporting]  
-[Help and Support][Help]  
+[Installation](Installation)  
+[Documenting your code](Documenting)  
+[Exporting your documentation](Exporting)  
+[Help and Support](Help)  
   
 **Quick Reference**  
  [HugoMarkdownDocsExporter](HugoMarkdownDocsExporter)  
