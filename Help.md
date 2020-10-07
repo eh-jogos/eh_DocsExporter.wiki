@@ -1,4 +1,4 @@
-## Help and Support
+# Help and Support
 
 I hope this plugin is useful and helps you out in any way. If you encounter any bugs, or need help with something in the plugin, please open an [issue on GitHub](https://github.com/eh-jogos/eh_DocsExporter/issues)!
 
